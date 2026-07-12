@@ -1,0 +1,10 @@
+{
+  "name": "Vessó — Assistente PNA",
+  "short_name": "Vessó",
+  "description": "Assistente de preparação para o concurso público da Polícia Nacional de Angola.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#100d0b",
+  "theme_color": "#100d0b",
+  "icons": []
+}

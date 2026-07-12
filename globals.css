@@ -1,0 +1,70 @@
+:root {
+  --bg: #100d0b;
+  --panel: #191410;
+  --panel-2: #201a15;
+  --line: #33291f;
+  --cream: #f2ead9;
+  --muted: #a89c88;
+  --red: #c1272d;
+  --red-dim: #7a1a1e;
+  --gold: #c9a24b;
+  --mono: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
+  --sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--cream);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-image:
+    linear-gradient(180deg, rgba(193, 39, 45, 0.08), transparent 220px),
+    repeating-linear-gradient(
+      transparent,
+      transparent 39px,
+      rgba(242, 234, 217, 0.02) 40px
+    );
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--red-dim);
+  color: var(--cream);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@keyframes blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
